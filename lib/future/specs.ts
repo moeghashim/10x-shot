@@ -49,7 +49,7 @@ export const futureSpecs: Record<"en" | "ar", FutureSpec> = {
             },
             {
               label: "Shipped surfaces",
-              value: "Progress + roadmap cards + stack matrix",
+              value: "Progress + planning board + Stack tier board",
               hint: "Future bets must map back to a public surface we can measure or ship.",
             },
             {
@@ -104,10 +104,10 @@ export const futureSpecs: Record<"en" | "ar", FutureSpec> = {
           confidenceLabel: "Confidence",
           confidence: "High",
           description:
-            "The strongest view is not one project at a time. The system should compare projects, surface stalled bets, and show where leverage is compounding across the portfolio.",
+            "Progress and Stack already filter by project. The next bet is to connect those views into clearer comparisons, expose stalled work, and learn where effort compounds across the portfolio.",
           proof: [
-            "Project filters produce sharper decisions",
-            "Stack items stay linked to projects, usage, and reasons",
+            "Project filters help reveal patterns across progress and Stack",
+            "Comparisons connect tools and project outcomes without inventing causation",
             "Projections stay private while public pages stay factual",
           ],
         },
@@ -245,7 +245,7 @@ export const futureSpecs: Record<"en" | "ar", FutureSpec> = {
             },
             {
               label: "أسطح تم شحنها",
-              value: "التقدم + بطاقات خارطة الطريق + مصفوفة التقنيات",
+              value: "التقدم + لوحة التخطيط + لوحة مستويات التقنيات",
               hint: "يجب أن تعود الرهانات المستقبلية إلى سطح عام يمكن قياسه أو شحنه.",
             },
             {
@@ -300,10 +300,10 @@ export const futureSpecs: Record<"en" | "ar", FutureSpec> = {
           confidenceLabel: "الثقة",
           confidence: "عال",
           description:
-            "أقوى عرض ليس مشروعاً واحداً في كل مرة. يجب أن يقارن النظام المشاريع، ويظهر الرهانات المتوقفة، ويوضح أين تتراكم الرافعة عبر المحفظة.",
+            "يمكن تصفية التقدم والتقنيات حسب المشروع بالفعل. الرهان التالي هو ربط العرضين لمقارنات أوضح، وإظهار العمل المتوقف، وفهم أين تتراكم نتائج الجهد عبر المحفظة.",
           proof: [
-            "فلاتر المشاريع تقود قرارات أوضح",
-            "عناصر التقنية تبقى مرتبطة بالمشاريع والاستخدام وأسباب الاختيار",
+            "تساعد فلاتر المشاريع في كشف الأنماط بين التقدم والتقنيات",
+            "تربط المقارنات الأدوات بنتائج المشاريع من دون افتراض علاقة سببية",
             "التوقعات تبقى خاصة بينما تبقى الصفحات العامة واقعية",
           ],
         },
